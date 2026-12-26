@@ -72,7 +72,3 @@ It helps identify the important features influencing network threat predictions 
 - Develop a unified interactive dashboard for both detection models.
 - Extend threat detection capabilities to additional cybersecurity use cases.
 
-## Author
-
-**Your Name**  
-Computer Science Engineer | Machine Learning | Deep Learning | Generative AI
